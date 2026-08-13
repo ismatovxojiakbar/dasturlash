@@ -1,0 +1,56 @@
+.kal {
+    background-color: darkblue;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 7px solid aqua;
+}
+
+img {
+    width: 250px;
+    border-radius: 20px;
+    border-bottom: 7px solid aqua;
+    border-top: 7px solid aqua;
+
+
+}
+
+.bla-bla {
+    text-align: center;
+    border: 3px solid darkblue;
+    margin-top: 20px;
+    border-radius: 20px;
+    width: 900px;
+    margin: 20px auto;
+}
+
+.jake {
+    display: flex;
+    justify-content: space-around;
+}
+
+.guy {
+    background-color: rgb(85, 85, 223);
+    width: 400px;
+    height: 200px;
+    text-align: center;
+    padding-top: 50px;
+    border-radius: 20px;
+    border-left: 5px solid darkblue;
+    border-right: 5px solid darkblue;
+
+}
+
+.title {
+    color: darkblue;
+}
+
+.lake {
+    background-color: darkblue;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    margin-top: 30px;
+    border-top: 5px solid aqua;
+}
